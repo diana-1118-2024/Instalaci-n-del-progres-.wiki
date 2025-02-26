@@ -552,10 +552,9 @@ Después de reiniciarse, aparecerá una ventana donde se ingresa el usuario root
 
 # Instalación de ZoiPer
 
- ZoiPer es un cliente VoIP compatible con protocolos abiertos como SIP, es un tipo softphone, es decir, un software que usa la tecnología de Voz sobre IP para hacer o recibir llamadas desde una web o una aplicación. Es decir, permite hacer llamadas desde internet con las características de un móvil inteligente, sin la necesidad de tener un teléfono convencional de escritorio. (Softphone Zoiper, 2019).
-
 Mediante esta aplicación, se pueden realizar llamadas proporcionados por Issabel, para eso se descarga y se instala zoiper con el siguiente enlace: https://www.zoiper.com/en/voip-softphone/download/current
 Luego, se configuran las extensiones, dirección IP y automáticamente se registrarán. 
+![Captura de pantalla 2025-01-28 103614](https://github.com/user-attachments/assets/ca55a2a9-1a98-4549-8cbb-86efe5782b6d)
 
 Verificación del función correcto
 
